@@ -1,6 +1,10 @@
 # 💫 About Me:
 🔭 Currently building Machine Learning models and intelligent automation systems<br>👯 Open to collaborating on AI-driven projects and innovative tech solutions<br>🤝 Exploring guidance in scalable AI systems, model optimization, and deployment<br>🌱 Learning Artificial Intelligence, Deep Learning, and advanced Python<br>💬 Ask me about Machine Learning, Automation (Appium), Python, and Data Analytics<br>⚡ Fun fact: I believe AI can solve real-world problems and I'm working to be part of that change 🚀
 
+## 🚀 Featured Projects:
+
+- **[UnBLA](https://github.com/vivekghodekar001/unbla)** — Counter-toolkit that restores analyzability of BLA-hardened artifacts for authorized reverse engineering, with a Token Optimizer for AI-agent context budgets.
+- **[InspectServe](https://github.com/vivekghodekar001/InspectServe)** — FastAPI visual anomaly-detection service using memory-bank scoring, with Docker, tests, and CI. Live demo: https://inspectserve.vercel.app
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/vivekk._.2/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/vivek-ghodekar-1b513b363) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/VIVEKGHODE46691) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vivekghodekar001@gmail.com) 
